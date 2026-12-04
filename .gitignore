@@ -1,0 +1,23 @@
+# Node modules
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment files
+.env
+*.env
+*/.env
+**/*.env
+.env.local
+*.env.local
+*/.env.local
+**/*.env.local
+
+# Logs
+*.log
+
+# unnecessary files
+PRD mentorconnect.docx
+postman.json
+New Text Document.txt
+images.jpeg
